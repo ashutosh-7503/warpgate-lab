@@ -1,0 +1,9 @@
+apiVersion: warpgate/v1
+kind: Role
+metadata: { name: sales-team }
+spec: {description: "Sales team"}
+---
+apiVersion: warpgate/v1
+kind: Role
+metadata: { name: support-team }
+spec: {description: "Support team"}

@@ -1,0 +1,27 @@
+apiVersion: warpgate/v1
+kind: Target
+metadata: { name: mysql-sales }
+spec:
+  roles: [sales-team]
+  options:
+    mysql:
+      host: mysql
+      port: 3306
+      username: wg-sales-ro
+      auth: { kind: password, password: "9260" }
+      default_database_name: appdb
+      tls: { mode: required, verify: false }
+---
+apiVersion: warpgate/v1
+kind: Target
+metadata: { name: mysql-support }
+spec:
+  roles: [support-team]
+  options:
+    mysql:
+      host: mysql
+      port: 3306
+      username: wg-support-ro
+      auth: { kind: password, password: "9260" }
+      default_database_name: appdb
+      tls: { mode: required, verify: false }
