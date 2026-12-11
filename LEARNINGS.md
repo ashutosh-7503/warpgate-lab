@@ -27,5 +27,4 @@
 ## TablePlus and cleartext auth
 - Warpgate's MySQL listener only offers `mysql_clear_password`. This is not configurable. Warpgate needs the real password to check it against its own user store and policies, so it can't use MySQL's hash-based challenge methods.
 - MySQL client libraries refuse cleartext auth unless the client enables it. TablePlus error: `Authentication plugin 'mysql_clear_password' cannot be loaded: plugin not enabled`.
-- Fix without changing TablePlus: start it with `LIBMYSQL_ENABLE_CLEARTEXT_PLUGIN=1` (read by libmysqlclient). Works on Linux (tested). Keep SSL `REQUIRED`, since the password is only protected by TLS.
-- TablePlus has no UI option for this (open request: TablePlus-Linux issue #135). Org-wide rollout means pushing the environment variable to machines (device management), not updating TablePlus.
+- Fix without changing TablePlus: start it with `LIBMYSQL_ENABLE_CLEARTEXT_PLUGIN=1` (read by libmysqlclient). Works on Linux (tested). Keep SSL `REQUIRED`, since the password is only protected by TLS. Table plus has a option in other option to enable CLEARTEXT_PLUGIN.

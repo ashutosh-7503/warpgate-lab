@@ -73,8 +73,9 @@ Connection type: MySQL.
 - [x] 5. Connect as `alice` and `bob` (mysql CLI: `--ssl-mode=REQUIRED --enable-cleartext-plugin`). Table access checked for both.
 - [x] 5b. Connect with TablePlus
 - [x] 6. Run the tests
-- [x] 7. Find and read the logs (location, format, what is recorded for MySQL)
-- [x] 8. Time limits: role assignment expiry, tickets, session approvals (check docs)
+- [x] 7. Integrate rotation of passwords
+- [x] 8. Find and read the logs (location, format, what is recorded for MySQL)
+- [x] 9. Time limits: role assignment expiry, tickets, session approvals (check docs)
 
 ## Later (optional)
 - MySQL TLS with a trusted CA: mkcert cert for host `mysql`, mount the CA into Warpgate's `/etc/ssl/certs`, set target `tls.verify: true`.
